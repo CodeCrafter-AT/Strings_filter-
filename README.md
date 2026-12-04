@@ -11,7 +11,7 @@ An offline, streaming Python 3 command-line utility for extracting **ASCII** and
   - `paths`: Linux paths, Windows paths, UNC shares, and relative paths (excluding URL path fragments).
   - `emails`, `domains`, `registry`, `extensions`, `config_keys`.
 - **Single-Pass Filtering**: Combines indicator type filters, multiple `--include` / `--exclude` regular expressions, `--ignore-case`, `--unique` deduplication (preserving first-seen offset and occurrence count), and `--sort offset|alpha`.
-- **Multiple Output Formats**: Terminal report, JSON, RFC 4180 CSV, and plain text.
+- **Multiple Output Formats**: Terminal report, JSON, this is where we  RFC 4180 CSV, and plain text.
 - **Offline & Hardened**: Never executes inspected binaries, avoids uncontrolled memory allocation via `max_length` and `max_results`, and refuses symlinks by default.
 
 ## Installation
