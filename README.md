@@ -1,4 +1,4 @@
-# strings-filter
+# Strings-filter
 
 An offline, streaming Python 3 command-line utility for extracting **ASCII** and **UTF-16LE** strings from arbitrary binary files and filtering forensic indicators (URLs, validated IPv4/IPv6 addresses, file paths, emails, domains, Windows registry paths, file extensions, and configuration keys).
 
